@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: roblox-bypass-api
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 3001
+      - key: PROXY_WORKER
+        value: https://roblox-proxy.stfuhis1.workers.dev
